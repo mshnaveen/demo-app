@@ -1,0 +1,225 @@
+2026-07-08 19:20:25.927 [info] [main] Log level: Info
+2026-07-08 19:20:25.927 [info] [main] Validating found git in: "git"
+2026-07-08 19:20:25.927 [info] [main] Using git "2.53.0" from "git"
+2026-07-08 19:20:25.927 [info] [Model][doInitialScan] Initial repository scan started
+2026-07-08 19:20:25.927 [info] > git rev-parse --show-toplevel [78ms]
+2026-07-08 19:20:25.927 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [198ms]
+2026-07-08 19:20:26.356 [info] [Model][openRepository] Opened repository (path): /workspaces/demo-app
+2026-07-08 19:20:26.360 [info] [Model][openRepository] Opened repository (real path): /workspaces/demo-app
+2026-07-08 19:20:26.360 [info] [Model][openRepository] Opened repository (kind): repository
+2026-07-08 19:20:26.619 [info] [Model][doInitialScan] Initial repository scan completed - repositories (1), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2026-07-08 19:20:26.642 [info] > git config --get --local core.virtualfilesystem [240ms]
+2026-07-08 19:20:26.642 [warning] [Git][config] git config failed: Failed to execute git
+2026-07-08 19:20:26.650 [info] > git config --get commit.template [13ms]
+2026-07-08 19:20:27.069 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [386ms]
+2026-07-08 19:20:27.102 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/workspaces/demo-app/.git/refs/remotes/origin/master'
+2026-07-08 19:20:27.105 [info] > git rev-parse refs/remotes/origin/master [3ms]
+2026-07-08 19:20:27.144 [info] > git status -z -uall [26ms]
+2026-07-08 19:20:27.148 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [13ms]
+2026-07-08 19:20:27.267 [info] > git config --get commit.template [57ms]
+2026-07-08 19:20:27.267 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [75ms]
+2026-07-08 19:20:27.306 [info] > git config --get --local branch.master.vscode-merge-base [29ms]
+2026-07-08 19:20:27.306 [warning] [Git][config] git config failed: Failed to execute git
+2026-07-08 19:20:27.326 [info] > git reflog master --grep-reflog=branch: Created from *. [8ms]
+2026-07-08 19:20:27.338 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [33ms]
+2026-07-08 19:20:27.440 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/workspaces/demo-app/.git/refs/remotes/origin/master'
+2026-07-08 19:20:27.441 [info] > git symbolic-ref --short refs/remotes/origin/HEAD [103ms]
+2026-07-08 19:20:27.454 [info] > git rev-parse refs/remotes/origin/master [15ms]
+2026-07-08 19:20:27.487 [info] > git status -z -uall [17ms]
+2026-07-08 19:20:27.488 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/origin/master refs/remotes/origin/master [35ms]
+2026-07-08 19:20:27.506 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [23ms]
+2026-07-08 19:20:27.529 [info] > git config --add --local branch.master.vscode-merge-base origin/master [27ms]
+2026-07-08 19:20:27.573 [info] > git config --get commit.template [24ms]
+2026-07-08 19:20:27.574 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [10ms]
+2026-07-08 19:20:27.590 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/workspaces/demo-app/.git/refs/remotes/origin/master'
+2026-07-08 19:20:27.593 [info] > git rev-parse refs/remotes/origin/master [3ms]
+2026-07-08 19:20:27.626 [info] > git status -z -uall [19ms]
+2026-07-08 19:20:27.630 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [9ms]
+2026-07-08 19:20:27.657 [info] > git merge-base refs/heads/master refs/remotes/origin/master [9ms]
+2026-07-08 19:20:27.667 [info] > git merge-base refs/heads/master refs/remotes/origin/master [28ms]
+2026-07-08 19:20:27.679 [info] > git check-ignore -v -z --stdin [22ms]
+2026-07-08 19:20:27.680 [info] > git diff --raw --numstat --diff-filter=ADMR -z --find-renames=50% d75e1a7da98de58fc4f62511e36978f8879dbe5e...refs/remotes/origin/master -- [13ms]
+2026-07-08 19:20:27.686 [info] > git diff --raw --numstat --diff-filter=ADMR -z --find-renames=50% d75e1a7da98de58fc4f62511e36978f8879dbe5e...refs/remotes/origin/master -- [7ms]
+2026-07-08 19:20:29.068 [info] > git config --local -l [16ms]
+2026-07-08 19:20:29.161 [info] > git config --get commit.template [98ms]
+2026-07-08 19:20:29.246 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [86ms]
+2026-07-08 19:20:29.258 [info] > git config --local -l [28ms]
+2026-07-08 19:20:29.258 [info] > git config --local -l [41ms]
+2026-07-08 19:20:29.259 [info] > git config --local -l [54ms]
+2026-07-08 19:20:29.260 [info] > git config --local -l [68ms]
+2026-07-08 19:20:29.272 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/workspaces/demo-app/.git/refs/remotes/origin/master'
+2026-07-08 19:20:29.307 [info] > git rev-parse refs/remotes/origin/master [35ms]
+2026-07-08 19:20:29.514 [info] > git status -z -uall [175ms]
+2026-07-08 19:20:29.519 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [142ms]
+2026-07-08 19:20:30.059 [info] > git config --local -l [33ms]
+2026-07-08 19:20:30.073 [info] > git for-each-ref --count=10 --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) refs/heads/ [61ms]
+2026-07-08 19:20:30.085 [info] > git config --local -l [82ms]
+2026-07-08 19:20:30.085 [info] > git config --local -l [93ms]
+2026-07-08 19:20:30.088 [info] > git config --local -l [102ms]
+2026-07-08 19:20:30.088 [info] > git config --local -l [115ms]
+2026-07-08 19:20:30.089 [info] > git config --local -l [125ms]
+2026-07-08 19:20:30.630 [info] > git config --local -l [546ms]
+2026-07-08 19:20:30.685 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [44ms]
+2026-07-08 19:20:46.576 [info] > git check-ignore -v -z --stdin [5ms]
+2026-07-08 19:20:46.690 [info] > git show --textconv :pom.xml [32ms]
+2026-07-08 19:20:46.692 [info] > git ls-files --stage -- pom.xml [19ms]
+2026-07-08 19:20:46.711 [info] > git check-ignore -v -z --stdin [22ms]
+2026-07-08 19:20:46.739 [info] > git hash-object -t tree /dev/null [31ms]
+2026-07-08 19:20:46.739 [warning] [GitFileSystemProvider][stat] File not found - git:/workspaces/demo-app/pom.xml.git?%7B%22path%22%3A%22%2Fworkspaces%2Fdemo-app%2Fpom.xml%22%2C%22ref%22%3A%22%22%7D
+2026-07-08 19:20:46.740 [info] > git hash-object -t tree /dev/null [7ms]
+2026-07-08 19:20:46.741 [warning] [GitFileSystemProvider][readFile] File not found - git:/workspaces/demo-app/pom.xml.git?%7B%22path%22%3A%22%2Fworkspaces%2Fdemo-app%2Fpom.xml%22%2C%22ref%22%3A%22%22%7D
+2026-07-08 19:20:46.965 [info] > git config --get commit.template [19ms]
+2026-07-08 19:20:46.971 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [10ms]
+2026-07-08 19:20:47.023 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/workspaces/demo-app/.git/refs/remotes/origin/master'
+2026-07-08 19:20:47.024 [info] > git rev-parse refs/remotes/origin/master [1ms]
+2026-07-08 19:20:47.060 [info] > git status -z -uall [18ms]
+2026-07-08 19:20:47.065 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [10ms]
+2026-07-08 19:21:05.411 [info] > git config --get commit.template [0ms]
+2026-07-08 19:21:05.422 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [1ms]
+2026-07-08 19:21:05.429 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/workspaces/demo-app/.git/refs/remotes/origin/master'
+2026-07-08 19:21:05.431 [info] > git rev-parse refs/remotes/origin/master [2ms]
+2026-07-08 19:21:05.450 [info] > git status -z -uall [11ms]
+2026-07-08 19:21:05.452 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [4ms]
+2026-07-08 19:21:21.037 [info] > git check-ignore -v -z --stdin [4ms]
+2026-07-08 19:21:21.807 [info] > git check-ignore -v -z --stdin [4ms]
+2026-07-08 19:21:21.893 [info] > git show --textconv :jenkinsfile [17ms]
+2026-07-08 19:21:21.893 [info] > git ls-files --stage -- jenkinsfile [7ms]
+2026-07-08 19:21:21.894 [warning] [GitFileSystemProvider][stat] File not found - git:/workspaces/demo-app/jenkinsfile.git?%7B%22path%22%3A%22%2Fworkspaces%2Fdemo-app%2Fjenkinsfile%22%2C%22ref%22%3A%22%22%7D
+2026-07-08 19:21:21.898 [warning] [GitFileSystemProvider][readFile] File not found - git:/workspaces/demo-app/jenkinsfile.git?%7B%22path%22%3A%22%2Fworkspaces%2Fdemo-app%2Fjenkinsfile%22%2C%22ref%22%3A%22%22%7D
+2026-07-08 19:21:23.448 [info] > git config --get commit.template [12ms]
+2026-07-08 19:21:23.449 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [3ms]
+2026-07-08 19:21:23.461 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/workspaces/demo-app/.git/refs/remotes/origin/master'
+2026-07-08 19:21:23.461 [info] > git rev-parse refs/remotes/origin/master [1ms]
+2026-07-08 19:21:23.484 [info] > git status -z -uall [16ms]
+2026-07-08 19:21:23.485 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [7ms]
+2026-07-08 19:21:57.143 [info] > git config --get commit.template [3ms]
+2026-07-08 19:21:57.154 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [2ms]
+2026-07-08 19:21:57.164 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/workspaces/demo-app/.git/refs/remotes/origin/master'
+2026-07-08 19:21:57.167 [info] > git rev-parse refs/remotes/origin/master [3ms]
+2026-07-08 19:21:57.185 [info] > git status -z -uall [12ms]
+2026-07-08 19:21:57.189 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [6ms]
+2026-07-08 19:22:05.864 [info] > git check-ignore -v -z --stdin [9ms]
+2026-07-08 19:22:05.944 [info] > git show --textconv :Jenkinsfile [15ms]
+2026-07-08 19:22:05.945 [warning] [GitFileSystemProvider][readFile] File not found - git:/workspaces/demo-app/Jenkinsfile.git?%7B%22path%22%3A%22%2Fworkspaces%2Fdemo-app%2FJenkinsfile%22%2C%22ref%22%3A%22%22%7D
+2026-07-08 19:22:05.946 [info] > git ls-files --stage -- Jenkinsfile [5ms]
+2026-07-08 19:22:05.946 [warning] [GitFileSystemProvider][stat] File not found - git:/workspaces/demo-app/Jenkinsfile.git?%7B%22path%22%3A%22%2Fworkspaces%2Fdemo-app%2FJenkinsfile%22%2C%22ref%22%3A%22%22%7D
+2026-07-08 19:22:05.971 [info] > git check-ignore -v -z --stdin [2ms]
+2026-07-08 19:22:06.472 [info] > git config --get commit.template [3ms]
+2026-07-08 19:22:06.488 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [3ms]
+2026-07-08 19:22:06.498 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/workspaces/demo-app/.git/refs/remotes/origin/master'
+2026-07-08 19:22:06.500 [info] > git rev-parse refs/remotes/origin/master [2ms]
+2026-07-08 19:22:06.524 [info] > git status -z -uall [18ms]
+2026-07-08 19:22:06.529 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [10ms]
+2026-07-08 19:22:28.258 [info] > git check-ignore -v -z --stdin [7ms]
+2026-07-08 19:22:28.345 [info] > git show --textconv :src [18ms]
+2026-07-08 19:22:28.349 [warning] [GitFileSystemProvider][readFile] File not found - git:/workspaces/demo-app/src.git?%7B%22path%22%3A%22%2Fworkspaces%2Fdemo-app%2Fsrc%22%2C%22ref%22%3A%22%22%7D
+2026-07-08 19:22:28.351 [info] > git ls-files --stage -- src [7ms]
+2026-07-08 19:22:28.351 [warning] [GitFileSystemProvider][stat] File not found - git:/workspaces/demo-app/src.git?%7B%22path%22%3A%22%2Fworkspaces%2Fdemo-app%2Fsrc%22%2C%22ref%22%3A%22%22%7D
+2026-07-08 19:22:28.383 [info] > git check-ignore -v -z --stdin [4ms]
+2026-07-08 19:22:28.888 [info] > git config --get commit.template [3ms]
+2026-07-08 19:22:28.896 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [0ms]
+2026-07-08 19:22:28.908 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/workspaces/demo-app/.git/refs/remotes/origin/master'
+2026-07-08 19:22:28.909 [info] > git rev-parse refs/remotes/origin/master [1ms]
+2026-07-08 19:22:28.939 [info] > git status -z -uall [17ms]
+2026-07-08 19:22:28.940 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [5ms]
+2026-07-08 19:23:40.291 [info] > git config --get commit.template [2ms]
+2026-07-08 19:23:40.306 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [3ms]
+2026-07-08 19:23:40.313 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/workspaces/demo-app/.git/refs/remotes/origin/master'
+2026-07-08 19:23:40.315 [info] > git rev-parse refs/remotes/origin/master [2ms]
+2026-07-08 19:23:40.334 [info] > git status -z -uall [13ms]
+2026-07-08 19:23:40.340 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [7ms]
+2026-07-08 19:23:46.264 [info] > git config --get commit.template [4ms]
+2026-07-08 19:23:46.282 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [4ms]
+2026-07-08 19:23:46.293 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/workspaces/demo-app/.git/refs/remotes/origin/master'
+2026-07-08 19:23:46.293 [info] > git rev-parse refs/remotes/origin/master [0ms]
+2026-07-08 19:23:46.321 [info] > git status -z -uall [17ms]
+2026-07-08 19:23:46.322 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2026-07-08 19:24:06.368 [info] > git config --get commit.template [43ms]
+2026-07-08 19:24:06.371 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [3ms]
+2026-07-08 19:24:06.379 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/workspaces/demo-app/.git/refs/remotes/origin/master'
+2026-07-08 19:24:06.382 [info] > git rev-parse refs/remotes/origin/master [3ms]
+2026-07-08 19:24:06.401 [info] > git status -z -uall [12ms]
+2026-07-08 19:24:06.402 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [5ms]
+2026-07-08 19:24:21.801 [info] > git config --get commit.template [1ms]
+2026-07-08 19:24:21.811 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [2ms]
+2026-07-08 19:24:21.816 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/workspaces/demo-app/.git/refs/remotes/origin/master'
+2026-07-08 19:24:21.819 [info] > git rev-parse refs/remotes/origin/master [3ms]
+2026-07-08 19:24:21.834 [info] > git status -z -uall [9ms]
+2026-07-08 19:24:21.836 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2026-07-08 19:24:37.962 [info] > git config --get commit.template [3ms]
+2026-07-08 19:24:37.976 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [6ms]
+2026-07-08 19:24:37.987 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/workspaces/demo-app/.git/refs/remotes/origin/master'
+2026-07-08 19:24:37.990 [info] > git rev-parse refs/remotes/origin/master [3ms]
+2026-07-08 19:24:38.017 [info] > git status -z -uall [16ms]
+2026-07-08 19:24:38.020 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [6ms]
+2026-07-08 19:24:51.252 [info] > git config --get commit.template [6ms]
+2026-07-08 19:24:51.266 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [2ms]
+2026-07-08 19:24:51.277 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/workspaces/demo-app/.git/refs/remotes/origin/master'
+2026-07-08 19:24:51.279 [info] > git rev-parse refs/remotes/origin/master [2ms]
+2026-07-08 19:24:51.302 [info] > git status -z -uall [14ms]
+2026-07-08 19:24:51.308 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [7ms]
+2026-07-08 19:25:17.494 [info] > git config --get commit.template [4ms]
+2026-07-08 19:25:17.509 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [2ms]
+2026-07-08 19:25:17.518 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/workspaces/demo-app/.git/refs/remotes/origin/master'
+2026-07-08 19:25:17.518 [info] > git rev-parse refs/remotes/origin/master [0ms]
+2026-07-08 19:25:17.553 [info] > git status -z -uall [25ms]
+2026-07-08 19:25:17.553 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [11ms]
+2026-07-08 19:25:22.286 [info] > git check-ignore -v -z --stdin [5ms]
+2026-07-08 19:25:29.064 [info] > git config --local -l [5ms]
+2026-07-08 19:25:29.127 [info] > git config --local -l [5ms]
+2026-07-08 19:25:39.805 [info] > git config --get commit.template [18ms]
+2026-07-08 19:25:39.808 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [4ms]
+2026-07-08 19:25:39.819 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/workspaces/demo-app/.git/refs/remotes/origin/master'
+2026-07-08 19:25:39.822 [info] > git rev-parse refs/remotes/origin/master [3ms]
+2026-07-08 19:25:39.854 [info] > git status -z -uall [18ms]
+2026-07-08 19:25:39.859 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [6ms]
+2026-07-08 19:25:40.229 [info] > git check-ignore -v -z --stdin [4ms]
+2026-07-08 19:25:51.409 [info] > git config --get commit.template [8ms]
+2026-07-08 19:25:51.411 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [3ms]
+2026-07-08 19:25:51.420 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/workspaces/demo-app/.git/refs/remotes/origin/master'
+2026-07-08 19:25:51.420 [info] > git rev-parse refs/remotes/origin/master [0ms]
+2026-07-08 19:25:51.448 [info] > git status -z -uall [19ms]
+2026-07-08 19:25:51.449 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [9ms]
+2026-07-08 19:25:56.586 [info] > git config --get commit.template [3ms]
+2026-07-08 19:25:56.596 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [3ms]
+2026-07-08 19:25:56.603 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/workspaces/demo-app/.git/refs/remotes/origin/master'
+2026-07-08 19:25:56.605 [info] > git rev-parse refs/remotes/origin/master [2ms]
+2026-07-08 19:25:56.626 [info] > git status -z -uall [15ms]
+2026-07-08 19:25:56.627 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [1ms]
+2026-07-08 19:26:15.493 [info] > git config --get commit.template [12ms]
+2026-07-08 19:26:15.494 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [3ms]
+2026-07-08 19:26:15.506 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/workspaces/demo-app/.git/refs/remotes/origin/master'
+2026-07-08 19:26:15.508 [info] > git rev-parse refs/remotes/origin/master [2ms]
+2026-07-08 19:26:15.534 [info] > git status -z -uall [14ms]
+2026-07-08 19:26:15.537 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [5ms]
+2026-07-08 19:26:26.649 [info] > git config --get commit.template [0ms]
+2026-07-08 19:26:26.660 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [2ms]
+2026-07-08 19:26:26.668 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/workspaces/demo-app/.git/refs/remotes/origin/master'
+2026-07-08 19:26:26.669 [info] > git rev-parse refs/remotes/origin/master [1ms]
+2026-07-08 19:26:26.685 [info] > git status -z -uall [9ms]
+2026-07-08 19:26:26.695 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [11ms]
+2026-07-08 19:26:59.489 [info] > git config --get commit.template [18ms]
+2026-07-08 19:26:59.498 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [9ms]
+2026-07-08 19:26:59.512 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/workspaces/demo-app/.git/refs/remotes/origin/master'
+2026-07-08 19:26:59.515 [info] > git rev-parse refs/remotes/origin/master [3ms]
+2026-07-08 19:26:59.546 [info] > git status -z -uall [21ms]
+2026-07-08 19:26:59.548 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [4ms]
+2026-07-08 19:27:06.475 [info] > git check-ignore -v -z --stdin [2ms]
+2026-07-08 19:27:18.714 [info] > git config --get commit.template [12ms]
+2026-07-08 19:27:18.722 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [9ms]
+2026-07-08 19:27:18.735 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/workspaces/demo-app/.git/refs/remotes/origin/master'
+2026-07-08 19:27:18.745 [info] > git rev-parse refs/remotes/origin/master [10ms]
+2026-07-08 19:27:18.775 [info] > git status -z -uall [23ms]
+2026-07-08 19:27:18.777 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2026-07-08 19:27:35.264 [info] > git config --get commit.template [14ms]
+2026-07-08 19:27:35.264 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [3ms]
+2026-07-08 19:27:35.278 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/workspaces/demo-app/.git/refs/remotes/origin/master'
+2026-07-08 19:27:35.280 [info] > git rev-parse refs/remotes/origin/master [3ms]
+2026-07-08 19:27:35.301 [info] > git status -z -uall [11ms]
+2026-07-08 19:27:35.303 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2026-07-08 19:27:52.532 [info] > git config --get commit.template [4ms]
+2026-07-08 19:27:52.549 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [3ms]
+2026-07-08 19:27:52.557 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/workspaces/demo-app/.git/refs/remotes/origin/master'
+2026-07-08 19:27:52.560 [info] > git rev-parse refs/remotes/origin/master [3ms]
+2026-07-08 19:27:52.575 [info] > git status -z -uall [9ms]
+2026-07-08 19:27:52.577 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
