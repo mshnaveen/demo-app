@@ -50,3 +50,12 @@
 2026-07-08 19:39:58.633 [info] [Review+0] No matching pull request metadata found locally for current branch master
 2026-07-08 19:39:59.725 [info] [Review+0] No matching pull request metadata found on GitHub for current branch master
 2026-07-08 19:39:59.871 [info] [Review+0] Polling found no change. Backing off to 1200s.
+2026-07-08 19:59:59.872 [info] [Review+0] Skipping poll: window is not focused
+2026-07-08 20:11:18.618 [info] [Review+0] Polling for state change...
+2026-07-08 20:11:18.618 [info] [Review+0] Validate state in progress
+2026-07-08 20:11:18.618 [info] [Review+0] Validating state...
+2026-07-08 20:11:18.681 [info] [FolderRepositoryManager+0] Found GitHub remote for folder /workspaces/demo-app
+2026-07-08 20:11:18.682 [info] [FolderRepositoryManager+0] Using in-memory cached assignable users.
+2026-07-08 20:11:18.700 [info] [Review+0] No matching pull request metadata found locally for current branch master
+2026-07-08 20:11:19.858 [info] [Review+0] No matching pull request metadata found on GitHub for current branch master
+2026-07-08 20:11:20.014 [info] [Review+0] Polling found no change. Backing off to 1800s.

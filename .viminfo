@@ -12,7 +12,7 @@
 ~h
 # Command Line History (newest to oldest):
 :wq!
-|2,0,1783538818,,"wq!"
+|2,0,1783541596,,"wq!"
 
 # Search String History (newest to oldest):
 
@@ -25,18 +25,37 @@
 # Registers:
 
 # File marks:
-'0  13  0  /workspaces/demo-app/src/main/java/com/example/App.java
-|4,48,13,0,1783538818,"/workspaces/demo-app/src/main/java/com/example/App.java"
+'0  4  3  ~/.gitignore
+|4,48,4,3,1783541596,"~/.gitignore"
+'1  13  0  /workspaces/demo-app/src/main/java/com/example/App.java
+|4,49,13,0,1783538818,"/workspaces/demo-app/src/main/java/com/example/App.java"
 
 # Jumplist (newest first):
+-'  4  3  ~/.gitignore
+|4,39,4,3,1783541596,"~/.gitignore"
+-'  1  0  ~/.gitignore
+|4,39,1,0,1783541582,"~/.gitignore"
+-'  13  0  /workspaces/demo-app/src/main/java/com/example/App.java
+|4,39,13,0,1783538818,"/workspaces/demo-app/src/main/java/com/example/App.java"
 -'  13  0  /workspaces/demo-app/src/main/java/com/example/App.java
 |4,39,13,0,1783538818,"/workspaces/demo-app/src/main/java/com/example/App.java"
 -'  10  0  /workspaces/demo-app/src/main/java/com/example/App.java
 |4,39,10,0,1783538790,"/workspaces/demo-app/src/main/java/com/example/App.java"
+-'  10  0  /workspaces/demo-app/src/main/java/com/example/App.java
+|4,39,10,0,1783538790,"/workspaces/demo-app/src/main/java/com/example/App.java"
+-'  1  0  /workspaces/demo-app/src/main/java/com/example/App.java
+|4,39,1,0,1783538738,"/workspaces/demo-app/src/main/java/com/example/App.java"
 -'  1  0  /workspaces/demo-app/src/main/java/com/example/App.java
 |4,39,1,0,1783538738,"/workspaces/demo-app/src/main/java/com/example/App.java"
 
 # History of marks within files (newest to oldest):
+
+> ~/.gitignore
+	*	1783541593	0
+	"	4	3
+	^	4	4
+	.	4	3
+	+	4	3
 
 > /workspaces/demo-app/src/main/java/com/example/App.java
 	*	1783538814	0
